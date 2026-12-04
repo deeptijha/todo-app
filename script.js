@@ -62,5 +62,10 @@ function getTasks(){
     render();
     
 }
+taskText.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    addBtn.click();
+  }
+});
 
 
